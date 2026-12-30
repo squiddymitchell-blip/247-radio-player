@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f6f1">
+  <meta name="description" content="Listen live to 24/7 Radio, great music around the clock.">
+  <title>24/7 Radio | Listen live</title>
+  <style>
+    :root{color-scheme:light;--ground:#f9f6f1;--card:#fff;--ink:#0c1a22;--muted:#394750;--line:#d9d4d1;--accent:#e81e4d;--accent-dark:#b7163d;--radius:20px;--shadow:0 8px 28px rgba(25,20,20,.08);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--ground);color:var(--ink);font:400 16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--accent-dark);text-underline-offset:3px}
+    a:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:8px}
+    .wrap{width:min(760px,calc(100% - 32px));margin-inline:auto}
+    header{display:flex;align-items:center;gap:12px;padding:24px 0}
+    .mark{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:#fde2e8;color:var(--accent-dark);font-weight:800}
+    .brand{font-weight:750;font-size:20px;letter-spacing:-.02em}
+    main{padding:clamp(24px,6vw,56px);background:linear-gradient(145deg,#fff,#fff4f6);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow)}
+    .eyebrow{margin:0 0 10px;color:var(--accent-dark);font-size:13px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+    h1{margin:0;font-size:clamp(34px,7vw,54px);line-height:1.05;letter-spacing:-.045em}
+    .intro{margin:16px 0 24px;color:var(--muted);font-size:18px}
+    .player{min-height:150px;padding:18px;background:#fff;border:1px solid var(--line);border-radius:16px;display:grid;place-items:center}
+    .fallback{margin:16px 0 0;color:var(--muted);font-size:14px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;padding:12px 18px;border-radius:14px;background:var(--accent);color:#fff;text-decoration:none;font-weight:750}
+    .button:hover{background:var(--accent-dark)}
+    footer{padding:22px 0 32px;color:#637078;font-size:14px}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><span class="mark" aria-hidden="true">24/7</span><span class="brand">24/7 Radio</span></header>
+    <main>
+      <p class="eyebrow">Live player</p>
+      <h1>Great music, around the clock.</h1>
+      <p class="intro">Listen live to 24/7 Radio using the Caster.fm player below.</p>
+      <section class="player" aria-label="24/7 Radio live player">
+        <div data-type="newStreamPlayer" data-publicToken="220cb48c-826d-48c3-b889-7ac0debb7144" data-theme="light" data-color="e81e4d" data-channelId="" data-rendered="false" class="cstrEmbed"><a href="https://www.caster.fm">Shoutcast Hosting</a> <a href="https://www.caster.fm">Stream Hosting</a> <a href="https://www.caster.fm">Radio Server Hosting</a></div>
+        <script src="//cdn.cloud.caster.fm//widgets/embed.js"></script>
+        <noscript>Enable JavaScript to load the Caster.fm live player.</noscript>
+      </section>
+      <p class="fallback">If the player does not load, try the station’s existing page.</p>
+      <a class="button" href="https://247rado.ismyradio.com/" target="_blank" rel="noopener">Open station website</a>
+    </main>
+    <footer>Player provided by Caster.fm. Stream playback will be checked after the page is published.</footer>
+  </div>
+</body>
+</html>
